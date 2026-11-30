@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "app-support-caches",
+  "title": "Application Support caches",
+  "localizedTitles": { "ru": "Кэши в Application Support" },
+  "category": "system",
+  "risk": "safe",
+  "kind": "glob",
+  "roots": ["~/Library/Application Support/*/Caches/*"],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "trash"
+}

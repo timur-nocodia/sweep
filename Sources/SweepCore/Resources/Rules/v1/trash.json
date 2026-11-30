@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "trash",
+  "title": "Trash",
+  "localizedTitles": { "ru": "Корзина" },
+  "category": "trash",
+  "risk": "caution",
+  "kind": "trash",
+  "roots": [],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "permanent"
+}

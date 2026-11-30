@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>app_name</key>
+	<string>Sweep</string>
+	<key>back</key>
+	<string>Назад</string>
+	<key>bundle_app</key>
+	<string>приложение</string>
+	<key>bundle_hint</key>
+	<string>Остатки в /Library помечены замком: их удаляют вручную, без root-helper.</string>
+	<key>bundle_leftover</key>
+	<string>остаток</string>
+	<key>cancel</key>
+	<string>Отмена</string>
+	<key>catalog_failed_description</key>
+	<string>Исправьте файл и перезапустите Sweep.</string>
+	<key>catalog_failed_title</key>
+	<string>Каталог правил не загрузился</string>
+	<key>category_applications</key>
+	<string>Приложения</string>
+	<key>category_developer</key>
+	<string>Разработка</string>
+	<key>category_downloads</key>
+	<string>Загрузки</string>
+	<key>category_files</key>
+	<string>Файлы</string>
+	<key>category_privacy</key>
+	<string>Приватность</string>
+	<key>category_system</key>
+	<string>Система</string>
+	<key>category_trash</key>
+	<string>Корзина</string>
+	<key>checking_access</key>
+	<string>Проверяем доступ…</string>
+	<key>choose_folder</key>
+	<string>Выбрать папку…</string>
+	<key>clean</key>
+	<string>Очистить…</string>
+	<key>clean_progress %lld %lld</key>
+	<string>%1$lld из %2$lld</string>
+	<key>cleaning</key>
+	<string>Очистка…</string>
+	<key>column_items</key>
+	<string>Элементы</string>
+	<key>column_section</key>
+	<string>Раздел</string>
+	<key>column_size</key>
+	<string>Объём</string>
+	<key>column_stage</key>
+	<string>Этап</string>
+	<key>confirm_clean_button</key>
+	<string>Очистить</string>
+	<key>confirm_permanent_toggle</key>
+	<string>Понимаю, что вернуть эти файлы нельзя</string>
+	<key>confirm_sections</key>
+	<string>Разделы</string>
+	<key>confirm_title</key>
+	<string>Подтверждение очистки</string>
+	<key>confirm_trash_note</key>
+	<string>Для режима «в Корзину» место освободится после её очистки.</string>
+	<key>current_section</key>
+	<string>Текущий раздел</string>
+	<key>deletion_permanent</key>
+	<string>Безвозвратно</string>
+	<key>deletion_trash</key>
+	<string>В Корзину</string>
+	<key>dev_branch</key>
+	<string>Ветка</string>
+	<key>dev_cache</key>
+	<string>Кэш</string>
+	<key>dev_caches_hint</key>
+	<string>Кэши Node, Rust, JVM, Go, .NET, Dart и редакторов. Восстанавливаются; закройте сборки. Homebrew/pip/SwiftPM — в «Кэшах приложений».</string>
+	<key>dev_clean_blocked</key>
+	<string>Этот элемент нельзя очистить.</string>
+	<key>dev_clear_selection</key>
+	<string>Снять</string>
+	<key>dev_close_app</key>
+	<string>Закройте приложение перед очисткой кэша.</string>
+	<key>dev_containers</key>
+	<string>App containers</string>
+	<key>dev_git_unavailable</key>
+	<string>Git-проверка недоступна; удаление отключено.</string>
+	<key>dev_issues</key>
+	<string>Часть мест не удалось прочитать</string>
+	<key>dev_last_commit</key>
+	<string>Последний commit</string>
+	<key>dev_move_selected</key>
+	<string>Выбранное в Корзину</string>
+	<key>dev_no_containers</key>
+	<string>Кэшей контейнеров не найдено</string>
+	<key>dev_no_findings</key>
+	<string>Ничего не найдено</string>
+	<key>dev_no_worktrees</key>
+	<string>Worktrees в dev-папках не найдены</string>
+	<key>dev_only_recommendation</key>
+	<string>Только рекомендация</string>
+	<key>dev_permission_hint</key>
+	<string>Выдайте Full Disk Access в System Settings и обновите.</string>
+	<key>dev_prune</key>
+	<string>Очистить…</string>
+	<key>dev_prune_cli_missing</key>
+	<string>CLI не найден.</string>
+	<key>dev_prune_confirm_title</key>
+	<string>Запустить prune контейнеров?</string>
+	<key>dev_prune_context_mismatch</key>
+	<string>CLI указывает на другой daemon; prune отключён.</string>
+	<key>dev_prune_daemon_unavailable</key>
+	<string>Daemon не запущен.</string>
+	<key>dev_prune_data_path_missing</key>
+	<string>Путь данных не найден.</string>
+	<key>dev_prune_disk_image</key>
+	<string>Docker.raw может не уменьшиться в macOS: место освобождается внутри VM. Нажмите «Обновить», чтобы увидеть актуальный размер.</string>
+	<key>dev_prune_done</key>
+	<string>Prune завершён</string>
+	<key>dev_prune_failed</key>
+	<string>Prune не удался</string>
+	<key>dev_prune_no_undo</key>
+	<string>Undo нет: это данные, а не Корзина.</string>
+	<key>dev_prune_output</key>
+	<string>Вывод</string>
+	<key>dev_prune_run</key>
+	<string>Запустить prune</string>
+	<key>dev_prune_unsupported</key>
+	<string>Prune здесь не поддерживается.</string>
+	<key>dev_prune_what</key>
+	<string>Удалит остановленные контейнеры, неиспользуемые сети, dangling images и build cache.</string>
+	<key>dev_prune_what_not</key>
+	<string>Не удаляет volumes и используемые images.</string>
+	<key>dev_rec_active</key>
+	<string>Активен.</string>
+	<key>dev_rec_app_cache</key>
+	<string>Кэш можно очистить.</string>
+	<key>dev_rec_detached</key>
+	<string>Detached HEAD.</string>
+	<key>dev_rec_dirty</key>
+	<string>Есть незакоммиченные изменения.</string>
+	<key>dev_rec_merged_clean</key>
+	<string>Влит. Можно удалить.</string>
+	<key>dev_rec_runtime_data</key>
+	<string>Данные runtime, не кэш.</string>
+	<key>dev_rec_runtime_prunable</key>
+	<string>Можно очистить неиспользуемое.</string>
+	<key>dev_rec_stale_clean</key>
+	<string>Похоже, заброшен. Проверьте.</string>
+	<key>dev_rec_unknown</key>
+	<string>Не удалось проверить.</string>
+	<key>dev_rec_unmerged</key>
+	<string>Не влит.</string>
+	<key>dev_runtimes</key>
+	<string>Container runtimes</string>
+	<key>dev_select_all</key>
+	<string>Выбрать всё</string>
+	<key>dev_selected_summary</key>
+	<string>%lld элементов · %@</string>
+	<key>dev_status_active</key>
+	<string>Активен</string>
+	<key>dev_status_detached</key>
+	<string>Detached</string>
+	<key>dev_status_dirty</key>
+	<string>Есть изменения</string>
+	<key>dev_status_merged</key>
+	<string>Влит</string>
+	<key>dev_status_stale</key>
+	<string>Заброшен</string>
+	<key>dev_status_unknown</key>
+	<string>Неизвестно</string>
+	<key>dev_target</key>
+	<string>Цель</string>
+	<key>dev_total</key>
+	<string>Всего</string>
+	<key>dev_unknown_git_hint</key>
+	<string>Откройте вручную или установите git; Sweep не будет это удалять.</string>
+	<key>dev_worktrees</key>
+	<string>Git worktrees</string>
+	<key>disk</key>
+	<string>Диск</string>
+	<key>disk_choose_prompt</key>
+	<string>Выберите папку для сканирования</string>
+	<key>disk_dev</key>
+	<string>Dev</string>
+	<key>disk_empty_message</key>
+	<string>Посмотрите, что занимает место, и удалите отдельные файлы.</string>
+	<key>disk_empty_title</key>
+	<string>Выберите папку</string>
+	<key>disk_explorer</key>
+	<string>Проводник</string>
+	<key>disk_file</key>
+	<string>Файл</string>
+	<key>disk_folder</key>
+	<string>Папка</string>
+	<key>disk_folders_not_deletable</key>
+	<string>Папки здесь не удаляются; откройте папку и выберите файлы.</string>
+	<key>disk_items</key>
+	<string>%lld элементов</string>
+	<key>disk_items_summary</key>
+	<string>%lld элементов · %@</string>
+	<key>disk_move_to_trash</key>
+	<string>В Корзину</string>
+	<key>disk_no_access</key>
+	<string>Нет доступа</string>
+	<key>disk_open</key>
+	<string>Открыть</string>
+	<key>disk_outside_home</key>
+	<string>Удаление доступно только внутри домашней папки.</string>
+	<key>disk_quick_look</key>
+	<string>Быстрый просмотр</string>
+	<key>disk_reveal</key>
+	<string>Показать в Finder</string>
+	<key>disk_scan_progress</key>
+	<string>%@ · %lld</string>
+	<key>disk_scanning</key>
+	<string>Сканирование…</string>
+	<key>disk_share</key>
+	<string>Доля</string>
+	<key>disk_usage_note</key>
+	<string>Доля от найденных сканом элементов, а не от всего диска.</string>
+	<key>disk_usage_title</key>
+	<string>Найдено сканом</string>
+	<key>done</key>
+	<string>Готово</string>
+	<key>empty_rule_description</key>
+	<string>Нажмите «Сканировать», чтобы обновить результат.</string>
+	<key>empty_rule_title</key>
+	<string>Ничего не найдено</string>
+	<key>failure_delete_failed</key>
+	<string>Не удалось удалить</string>
+	<key>failure_denied_by_policy</key>
+	<string>Запрещено политикой</string>
+	<key>failure_identity_changed</key>
+	<string>Файл изменился</string>
+	<key>failure_not_found</key>
+	<string>Не найдено</string>
+	<key>failure_permission_denied</key>
+	<string>Нет доступа</string>
+	<key>failure_read_only_volume</key>
+	<string>Том только для чтения</string>
+	<key>failure_too_recent</key>
+	<string>Слишком свежий</string>
+	<key>failure_trash_failed</key>
+	<string>Не удалось перенести в Корзину</string>
+	<key>folder_desktop</key>
+	<string>Рабочий стол</string>
+	<key>folder_documents</key>
+	<string>Документы</string>
+	<key>folder_downloads</key>
+	<string>Загрузки</string>
+	<key>folder_movies</key>
+	<string>Фильмы</string>
+	<key>home_folder</key>
+	<string>Домой</string>
+	<key>large_files_hint</key>
+	<string>Выберите файлы и нажмите «Очистить…». После подтверждения они по одному уйдут в Корзину; защищённые места останутся под замком.</string>
+	<key>last_scan %@</key>
+	<string>Скан от %@</string>
+	<key>loading_rules</key>
+	<string>Загрузка каталога правил…</string>
+	<key>lock_help</key>
+	<string>Удаление вручную в Finder: нужны права администратора</string>
+	<key>no_rule_description</key>
+	<string>Выберите категорию в боковом меню.</string>
+	<key>no_rule_title</key>
+	<string>Правило не выбрано</string>
+	<key>no_selection</key>
+	<string>Ничего не выбрано</string>
+	<key>not_scanned</key>
+	<string>Не сканировано</string>
+	<key>older_than_days %lld</key>
+	<string>старше %lld дн.</string>
+	<key>onboarding_all_granted</key>
+	<string>Все доступы выданы</string>
+	<key>onboarding_all_granted_hint</key>
+	<string>Sweep может читать всё необходимое. Больше ничего не нужно.</string>
+	<key>onboarding_checking_hint</key>
+	<string>Проверяем, что уже доступно.</string>
+	<key>onboarding_continue</key>
+	<string>Продолжить</string>
+	<key>onboarding_fda_action</key>
+	<string>Открыть настройки</string>
+	<key>onboarding_fda_body</key>
+	<string>Нужен для истории Safari, вложений Mail, iOS-бэкапов и кэшей Photos. macOS не показывает запрос — включите Sweep в настройках. Если статус не обновился, перезапустите Sweep.</string>
+	<key>onboarding_fda_granted</key>
+	<string>Разрешён</string>
+	<key>onboarding_fda_missing</key>
+	<string>Не разрешён</string>
+	<key>onboarding_fda_title</key>
+	<string>Полный доступ к диску</string>
+	<key>onboarding_folders_action</key>
+	<string>Разрешить доступ</string>
+	<key>onboarding_folders_body</key>
+	<string>Sweep читает «Загрузки», «Документы», «Рабочий стол» и «Фильмы», чтобы находить большие файлы и старые загрузки. macOS спросит про каждую папку.</string>
+	<key>onboarding_folders_denied</key>
+	<string>Доступ запрещён — включите его в настройках</string>
+	<key>onboarding_folders_granted</key>
+	<string>Доступ разрешён</string>
+	<key>onboarding_folders_title</key>
+	<string>Доступ к папкам</string>
+	<key>onboarding_folders_unknown</key>
+	<string>Ещё не проверено</string>
+	<key>onboarding_open_settings</key>
+	<string>Открыть настройки</string>
+	<key>onboarding_permissions_hint</key>
+	<string>Доступы можно изменить позже в настройках.</string>
+	<key>onboarding_privacy_note</key>
+	<string>Sweep работает только на этом Mac. Данные никуда не отправляются.</string>
+	<key>onboarding_recheck</key>
+	<string>Проверить снова</string>
+	<key>onboarding_skip</key>
+	<string>Не сейчас</string>
+	<key>onboarding_some_missing</key>
+	<string>Часть доступов не выдана</string>
+	<key>onboarding_some_missing_hint</key>
+	<string>Можно продолжить, но часть разделов покажет меньше данных.</string>
+	<key>onboarding_start</key>
+	<string>Начать</string>
+	<key>onboarding_subtitle</key>
+	<string>Локальный чистильщик с прозрачными правилами. Без сети и телеметрии.</string>
+	<key>onboarding_title</key>
+	<string>Добро пожаловать в Sweep</string>
+	<key>open_rules_folder</key>
+	<string>Открыть папку правил</string>
+	<key>overview</key>
+	<string>Обзор</string>
+	<key>overview_clean</key>
+	<string>Очистить выбранное…</string>
+	<key>overview_clear</key>
+	<string>Снять выбор</string>
+	<key>overview_empty_description</key>
+	<string>Выберите элементы в разделах или нажмите «Выбрать безопасное».</string>
+	<key>overview_no_items_description</key>
+	<string>В отсканированных разделах ничего не найдено.</string>
+	<key>overview_no_items_title</key>
+	<string>Нечего очищать</string>
+	<key>overview_no_scan_description</key>
+	<string>Запустите скан, чтобы увидеть, что можно очистить.</string>
+	<key>overview_no_scan_title</key>
+	<string>Данных скана пока нет</string>
+	<key>overview_section_count %lld</key>
+	<string>Разделов: %lld</string>
+	<key>overview_sections</key>
+	<string>Разделы</string>
+	<key>overview_select_safe</key>
+	<string>Выбрать безопасное</string>
+	<key>overview_selected</key>
+	<string>Выбрано</string>
+	<key>overview_selected_of_total %lld %lld</key>
+	<string>Выбрано %1$lld из %2$lld</string>
+	<key>overview_subtitle</key>
+	<string>Всё выбранное очищается одним пакетом.</string>
+	<key>overview_title</key>
+	<string>Обзор</string>
+	<key>plan_error_browser %@</key>
+	<string>Закройте %@: историю нельзя удалять при запущенном браузере</string>
+	<key>plan_error_confirmation</key>
+	<string>Подтвердите необратимое удаление</string>
+	<key>plan_error_empty</key>
+	<string>Ничего не выбрано</string>
+	<key>plan_error_invalid</key>
+	<string>В выбор попал чужой элемент</string>
+	<key>plan_error_mixed</key>
+	<string>Внутренняя ошибка: смешаны режимы удаления</string>
+	<key>plan_error_policy</key>
+	<string>Политика отклонила все выбранные элементы</string>
+	<key>plan_error_unknown %@</key>
+	<string>Очистка недоступна: %@</string>
+	<key>plan_failed_title</key>
+	<string>Очистка недоступна</string>
+	<key>privacy_hint</key>
+	<string>Удаляется безвозвратно. Браузер должен быть закрыт — иначе правило заблокировано.</string>
+	<key>queued</key>
+	<string>В очереди</string>
+	<key>ready</key>
+	<string>Готов</string>
+	<key>refresh</key>
+	<string>Обновить</string>
+	<key>report_aborted %@</key>
+	<string>Прервано: %@</string>
+	<key>report_apfs_clones</key>
+	<string>Клоны APFS: показанный объём может быть больше реально освобождаемого.</string>
+	<key>report_browser_running</key>
+	<string>Браузер запущен — ничего не удалено</string>
+	<key>report_empty_description</key>
+	<string>Запустите очистку, чтобы увидеть результат.</string>
+	<key>report_empty_title</key>
+	<string>Отчёта пока нет</string>
+	<key>report_journal_degraded</key>
+	<string>Журнал записался не полностью</string>
+	<key>report_permanent</key>
+	<string>безвозвратно</string>
+	<key>report_title</key>
+	<string>Отчёт</string>
+	<key>report_trashed</key>
+	<string>в Корзину</string>
+	<key>rescan</key>
+	<string>Сканировать снова</string>
+	<key>restore</key>
+	<string>Вернуть</string>
+	<key>retry</key>
+	<string>Повторить</string>
+	<key>risk_caution</key>
+	<string>Осторожно</string>
+	<key>risk_safe</key>
+	<string>Безопасно</string>
+	<key>rule_not_scanned_description</key>
+	<string>Запустите скан этого раздела или всех разделов.</string>
+	<key>rule_not_scanned_title</key>
+	<string>Раздел не сканирован</string>
+	<key>scan</key>
+	<string>Сканировать</string>
+	<key>scan_all</key>
+	<string>Сканировать всё</string>
+	<key>scan_between_sections</key>
+	<string>Переходим к следующему разделу…</string>
+	<key>scan_cancel_hint</key>
+	<string>Частичный отчёт не показывается. Можно отменить в любой момент.</string>
+	<key>scan_category %@</key>
+	<string>Сканировать категорию «%@»</string>
+	<key>scan_elapsed</key>
+	<string>Прошло</string>
+	<key>scan_failed %@</key>
+	<string>Скан прерван: %@</string>
+	<key>scan_home_folder</key>
+	<string>Сканировать домашнюю папку</string>
+	<key>scan_progress %@ %lld</key>
+	<string>%@: %lld элементов</string>
+	<key>scan_rule %@</key>
+	<string>Сканировать «%@»</string>
+	<key>scan_scope_all</key>
+	<string>Скан: все разделы</string>
+	<key>scan_scope_category %@</key>
+	<string>Скан: категория «%@»</string>
+	<key>scan_scope_rule %@</key>
+	<string>Скан: «%@»</string>
+	<key>scan_screen_title</key>
+	<string>Идёт сканирование</string>
+	<key>scan_sections_progress %lld %lld</key>
+	<string>%1$lld из %2$lld разделов</string>
+	<key>scan_stale_message</key>
+	<string>Элементы были восстановлены после undo. Запустите новый скан, чтобы обновить отчёт.</string>
+	<key>scan_stale_title</key>
+	<string>Результаты скана устарели</string>
+	<key>scan_this_section</key>
+	<string>Сканировать раздел</string>
+	<key>scan_total</key>
+	<string>Всего</string>
+	<key>scanning</key>
+	<string>Сканирование…</string>
+	<key>select_item %@</key>
+	<string>Выбрать %@</string>
+	<key>selected_count %lld</key>
+	<string>Выбрано: %lld</string>
+	<key>settings</key>
+	<string>Настройки…</string>
+	<key>settings_about</key>
+	<string>О программе</string>
+	<key>settings_access</key>
+	<string>Доступы</string>
+	<key>settings_data</key>
+	<string>Данные</string>
+	<key>settings_local_note</key>
+	<string>Sweep работает локально: без сети, телеметрии и автообновлений.</string>
+	<key>settings_onboarding</key>
+	<string>Показать знакомство снова</string>
+	<key>settings_rules_note</key>
+	<string>Правила — обычный JSON в папке Rules. Изменения применяются после перезапуска.</string>
+	<key>settings_support_path</key>
+	<string>Папка данных</string>
+	<key>settings_title</key>
+	<string>Настройки Sweep</string>
+	<key>settings_version</key>
+	<string>Версия</string>
+	<key>show_in_finder</key>
+	<string>Показать в Finder</string>
+	<key>sort_by</key>
+	<string>Сортировка</string>
+	<key>sort_date_newest</key>
+	<string>Сначала новые</string>
+	<key>sort_date_oldest</key>
+	<string>Сначала старые</string>
+	<key>sort_name_asc</key>
+	<string>Имя А–Я</string>
+	<key>sort_name_desc</key>
+	<string>Имя Я–А</string>
+	<key>sort_size_asc</key>
+	<string>Размер: сначала маленькие</string>
+	<key>sort_size_desc</key>
+	<string>Размер: сначала большие</string>
+	<key>space_confirm_button</key>
+	<string>В Корзину</string>
+	<key>space_confirm_title</key>
+	<string>Переместить в Корзину?</string>
+	<key>space_confirm_undo</key>
+	<string>Элементы можно вернуть из Корзины. Sweep сохранит undo-запись.</string>
+	<key>space_container_cache_warning</key>
+	<string>Приложение может пересоздать кэш. Закройте приложение перед очисткой.</string>
+	<key>space_denied_hint</key>
+	<string>Эти пути защищены или вне разрешённой области.</string>
+	<key>space_denied_title</key>
+	<string>Не будет удалено</string>
+	<key>space_done</key>
+	<string>Перемещено в Корзину</string>
+	<key>space_done_summary</key>
+	<string>%lld элементов · %@</string>
+	<key>space_failed</key>
+	<string>Не удалось подготовить очистку</string>
+	<key>space_reason_app_data</key>
+	<string>Данные приложения</string>
+	<key>space_reason_bundle</key>
+	<string>Бандл приложения</string>
+	<key>space_reason_credentials</key>
+	<string>Учётные данные</string>
+	<key>space_reason_denylist</key>
+	<string>Запрещённый путь</string>
+	<key>space_reason_immutable</key>
+	<string>Неизменяемый</string>
+	<key>space_reason_not_found</key>
+	<string>Не найдено</string>
+	<key>space_reason_not_worktree</key>
+	<string>Не worktree</string>
+	<key>space_reason_package</key>
+	<string>Пакет</string>
+	<key>space_reason_policy</key>
+	<string>Политика</string>
+	<key>space_reason_protected</key>
+	<string>Защищено</string>
+	<key>space_reason_runtime</key>
+	<string>Данные runtime</string>
+	<key>space_reason_symlink</key>
+	<string>Симлинк</string>
+	<key>space_reason_trash</key>
+	<string>Уже в Корзине</string>
+	<key>space_reason_vcs</key>
+	<string>Метаданные VCS</string>
+	<key>space_selected_summary</key>
+	<string>%lld элементов · %@</string>
+	<key>space_worktree_warning</key>
+	<string>Git-метаданные в основном репозитории останутся; позже можно выполнить `git worktree prune` вручную. Undo вернёт каталог.</string>
+	<key>stage_finished</key>
+	<string>Готово</string>
+	<key>stage_scanning</key>
+	<string>Сканируется</string>
+	<key>status_cancelled</key>
+	<string>Отменено</string>
+	<key>tcc_banner_action</key>
+	<string>Открыть доступ к диску</string>
+	<key>tcc_banner_title</key>
+	<string>Нет доступа к части папок</string>
+	<key>undo_conflicts</key>
+	<string>Конфликты (не перезаписаны)</string>
+	<key>undo_missing</key>
+	<string>Нет в Корзине</string>
+	<key>undo_permanent</key>
+	<string>Безвозвратные</string>
+	<key>undo_restored</key>
+	<string>Возвращено</string>
+	<key>undo_title</key>
+	<string>Возврат файлов</string>
+	<key>undo_uncertain</key>
+	<string>Неопределённые</string>
+</dict>
+</plist>

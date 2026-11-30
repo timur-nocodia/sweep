@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "photos-caches",
+  "title": "Photos caches",
+  "localizedTitles": { "ru": "Кэши Photos" },
+  "category": "system",
+  "risk": "safe",
+  "kind": "glob",
+  "roots": ["~/Library/Containers/com.apple.Photos/Data/Library/Caches/*"],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "trash"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "old-downloads",
+  "title": "Old downloads",
+  "localizedTitles": { "ru": "Старые загрузки" },
+  "category": "downloads",
+  "risk": "caution",
+  "kind": "glob",
+  "roots": ["~/Downloads/*"],
+  "exclude": [],
+  "minAgeDays": 30,
+  "minSizeBytes": 104857600,
+  "deletion": "trash"
+}

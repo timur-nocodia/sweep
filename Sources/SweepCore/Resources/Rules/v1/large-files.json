@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "large-files",
+  "title": "Large files",
+  "localizedTitles": { "ru": "Большие файлы" },
+  "category": "files",
+  "risk": "caution",
+  "kind": "largeFiles",
+  "roots": ["~/Downloads/**", "~/Documents/**", "~/Desktop/**", "~/Movies/**"],
+  "exclude": [],
+  "minAgeDays": 180,
+  "minSizeBytes": 524288000,
+  "deletion": "trash",
+  "limit": 200
+}

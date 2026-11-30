@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "safari-privacy",
+  "title": "Safari history and cookies",
+  "localizedTitles": { "ru": "История и куки Safari" },
+  "category": "privacy",
+  "risk": "caution",
+  "kind": "privacy",
+  "roots": [
+    "~/Library/Safari/History.db",
+    "~/Library/Safari/History.db-wal",
+    "~/Library/Safari/History.db-shm",
+    "~/Library/Cookies/Cookies.binarycookies",
+    "~/Library/Containers/com.apple.Safari/Data/Library/Cookies/Cookies.binarycookies"
+  ],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "permanent",
+  "browsers": ["com.apple.Safari"]
+}

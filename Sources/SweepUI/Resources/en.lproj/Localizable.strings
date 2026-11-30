@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>app_name</key>
+	<string>Sweep</string>
+	<key>back</key>
+	<string>Back</string>
+	<key>bundle_app</key>
+	<string>application</string>
+	<key>bundle_hint</key>
+	<string>Items in /Library are locked: remove them manually without a root helper.</string>
+	<key>bundle_leftover</key>
+	<string>leftover</string>
+	<key>cancel</key>
+	<string>Cancel</string>
+	<key>catalog_failed_description</key>
+	<string>Fix the file and restart Sweep.</string>
+	<key>catalog_failed_title</key>
+	<string>Rule catalog failed to load</string>
+	<key>category_applications</key>
+	<string>Applications</string>
+	<key>category_developer</key>
+	<string>Developer</string>
+	<key>category_downloads</key>
+	<string>Downloads</string>
+	<key>category_files</key>
+	<string>Files</string>
+	<key>category_privacy</key>
+	<string>Privacy</string>
+	<key>category_system</key>
+	<string>System</string>
+	<key>category_trash</key>
+	<string>Trash</string>
+	<key>checking_access</key>
+	<string>Checking access…</string>
+	<key>choose_folder</key>
+	<string>Choose Folder…</string>
+	<key>clean</key>
+	<string>Clean…</string>
+	<key>clean_progress %lld %lld</key>
+	<string>%1$lld of %2$lld</string>
+	<key>cleaning</key>
+	<string>Cleaning…</string>
+	<key>column_items</key>
+	<string>Items</string>
+	<key>column_section</key>
+	<string>Section</string>
+	<key>column_size</key>
+	<string>Size</string>
+	<key>column_stage</key>
+	<string>Stage</string>
+	<key>confirm_clean_button</key>
+	<string>Clean</string>
+	<key>confirm_permanent_toggle</key>
+	<string>I understand these files cannot be recovered</string>
+	<key>confirm_sections</key>
+	<string>Sections</string>
+	<key>confirm_title</key>
+	<string>Confirm cleanup</string>
+	<key>confirm_trash_note</key>
+	<string>For “Move to Trash”, space is freed after emptying the Trash.</string>
+	<key>current_section</key>
+	<string>Current section</string>
+	<key>deletion_permanent</key>
+	<string>Delete permanently</string>
+	<key>deletion_trash</key>
+	<string>Move to Trash</string>
+	<key>dev_branch</key>
+	<string>Branch</string>
+	<key>dev_cache</key>
+	<string>Cache</string>
+	<key>dev_caches_hint</key>
+	<string>Node, Rust, JVM, Go, .NET, Dart and editor caches. They rebuild on demand; close builds first. Homebrew/pip/SwiftPM are under Application caches.</string>
+	<key>dev_clean_blocked</key>
+	<string>Cannot clean this item.</string>
+	<key>dev_clear_selection</key>
+	<string>Clear</string>
+	<key>dev_close_app</key>
+	<string>Close the app before cleaning its cache.</string>
+	<key>dev_containers</key>
+	<string>App containers</string>
+	<key>dev_git_unavailable</key>
+	<string>Git check unavailable; deletion disabled.</string>
+	<key>dev_issues</key>
+	<string>Some locations could not be read</string>
+	<key>dev_last_commit</key>
+	<string>Last commit</string>
+	<key>dev_move_selected</key>
+	<string>Move selected to Trash</string>
+	<key>dev_no_containers</key>
+	<string>No container cache found</string>
+	<key>dev_no_findings</key>
+	<string>Nothing found</string>
+	<key>dev_no_worktrees</key>
+	<string>No worktrees found in dev folders</string>
+	<key>dev_only_recommendation</key>
+	<string>Recommendation only</string>
+	<key>dev_permission_hint</key>
+	<string>Grant Full Disk Access in System Settings and refresh.</string>
+	<key>dev_prune</key>
+	<string>Clean…</string>
+	<key>dev_prune_cli_missing</key>
+	<string>CLI not found.</string>
+	<key>dev_prune_confirm_title</key>
+	<string>Run container prune?</string>
+	<key>dev_prune_context_mismatch</key>
+	<string>CLI points to another daemon; prune disabled.</string>
+	<key>dev_prune_daemon_unavailable</key>
+	<string>Daemon is not running.</string>
+	<key>dev_prune_data_path_missing</key>
+	<string>Data path not found.</string>
+	<key>dev_prune_disk_image</key>
+	<string>Docker.raw may not shrink on macOS: space is freed inside the VM. Use Refresh to see the current size.</string>
+	<key>dev_prune_done</key>
+	<string>Prune finished</string>
+	<key>dev_prune_failed</key>
+	<string>Prune failed</string>
+	<key>dev_prune_no_undo</key>
+	<string>No undo: this is data, not Trash.</string>
+	<key>dev_prune_output</key>
+	<string>Output</string>
+	<key>dev_prune_run</key>
+	<string>Run prune</string>
+	<key>dev_prune_unsupported</key>
+	<string>Prune is not supported here.</string>
+	<key>dev_prune_what</key>
+	<string>Removes stopped containers, unused networks, dangling images, and build cache.</string>
+	<key>dev_prune_what_not</key>
+	<string>Does not remove volumes or images in use.</string>
+	<key>dev_rec_active</key>
+	<string>Active.</string>
+	<key>dev_rec_app_cache</key>
+	<string>Cache can be cleaned.</string>
+	<key>dev_rec_detached</key>
+	<string>Detached HEAD.</string>
+	<key>dev_rec_dirty</key>
+	<string>Has uncommitted changes.</string>
+	<key>dev_rec_merged_clean</key>
+	<string>Merged. Safe to delete.</string>
+	<key>dev_rec_runtime_data</key>
+	<string>Runtime data, not cache.</string>
+	<key>dev_rec_runtime_prunable</key>
+	<string>Can prune unused data.</string>
+	<key>dev_rec_stale_clean</key>
+	<string>Looks abandoned. Check first.</string>
+	<key>dev_rec_unknown</key>
+	<string>Could not verify.</string>
+	<key>dev_rec_unmerged</key>
+	<string>Not merged.</string>
+	<key>dev_runtimes</key>
+	<string>Container runtimes</string>
+	<key>dev_select_all</key>
+	<string>Select all</string>
+	<key>dev_selected_summary</key>
+	<string>%lld items · %@</string>
+	<key>dev_status_active</key>
+	<string>Active</string>
+	<key>dev_status_detached</key>
+	<string>Detached</string>
+	<key>dev_status_dirty</key>
+	<string>Dirty</string>
+	<key>dev_status_merged</key>
+	<string>Merged</string>
+	<key>dev_status_stale</key>
+	<string>Stale</string>
+	<key>dev_status_unknown</key>
+	<string>Unknown</string>
+	<key>dev_target</key>
+	<string>Target</string>
+	<key>dev_total</key>
+	<string>Total</string>
+	<key>dev_unknown_git_hint</key>
+	<string>Open it manually or install git; Sweep will not delete it.</string>
+	<key>dev_worktrees</key>
+	<string>Git worktrees</string>
+	<key>disk</key>
+	<string>Disk</string>
+	<key>disk_choose_prompt</key>
+	<string>Choose a folder to scan</string>
+	<key>disk_dev</key>
+	<string>Dev</string>
+	<key>disk_empty_message</key>
+	<string>See what takes up space and clean individual files.</string>
+	<key>disk_empty_title</key>
+	<string>Choose a folder</string>
+	<key>disk_explorer</key>
+	<string>Explorer</string>
+	<key>disk_file</key>
+	<string>File</string>
+	<key>disk_folder</key>
+	<string>Folder</string>
+	<key>disk_folders_not_deletable</key>
+	<string>Folders are not deleted here; open a folder and select files.</string>
+	<key>disk_items</key>
+	<string>%lld items</string>
+	<key>disk_items_summary</key>
+	<string>%lld items · %@</string>
+	<key>disk_move_to_trash</key>
+	<string>Move to Trash</string>
+	<key>disk_no_access</key>
+	<string>No access</string>
+	<key>disk_open</key>
+	<string>Open</string>
+	<key>disk_outside_home</key>
+	<string>Deletion is only available inside your home folder.</string>
+	<key>disk_quick_look</key>
+	<string>Quick Look</string>
+	<key>disk_reveal</key>
+	<string>Show in Finder</string>
+	<key>disk_scan_progress</key>
+	<string>%@ · %lld</string>
+	<key>disk_scanning</key>
+	<string>Scanning…</string>
+	<key>disk_share</key>
+	<string>Share</string>
+	<key>disk_usage_note</key>
+	<string>Share of items found by the scan, not total disk capacity.</string>
+	<key>disk_usage_title</key>
+	<string>Found by scan</string>
+	<key>done</key>
+	<string>Done</string>
+	<key>empty_rule_description</key>
+	<string>Scan to refresh the results.</string>
+	<key>empty_rule_title</key>
+	<string>Nothing found</string>
+	<key>failure_delete_failed</key>
+	<string>Could not delete</string>
+	<key>failure_denied_by_policy</key>
+	<string>Denied by policy</string>
+	<key>failure_identity_changed</key>
+	<string>File changed</string>
+	<key>failure_not_found</key>
+	<string>Not found</string>
+	<key>failure_permission_denied</key>
+	<string>Permission denied</string>
+	<key>failure_read_only_volume</key>
+	<string>Read-only volume</string>
+	<key>failure_too_recent</key>
+	<string>Too recent</string>
+	<key>failure_trash_failed</key>
+	<string>Could not move to Trash</string>
+	<key>folder_desktop</key>
+	<string>Desktop</string>
+	<key>folder_documents</key>
+	<string>Documents</string>
+	<key>folder_downloads</key>
+	<string>Downloads</string>
+	<key>folder_movies</key>
+	<string>Movies</string>
+	<key>home_folder</key>
+	<string>Home</string>
+	<key>large_files_hint</key>
+	<string>Select files and press Clean. They go to Trash one by one after confirmation; protected locations stay locked.</string>
+	<key>last_scan %@</key>
+	<string>Scan from %@</string>
+	<key>loading_rules</key>
+	<string>Loading the rule catalog…</string>
+	<key>lock_help</key>
+	<string>Remove manually in Finder: administrator rights are required</string>
+	<key>no_rule_description</key>
+	<string>Choose a category in the sidebar.</string>
+	<key>no_rule_title</key>
+	<string>No rule selected</string>
+	<key>no_selection</key>
+	<string>Nothing selected</string>
+	<key>not_scanned</key>
+	<string>Not scanned</string>
+	<key>older_than_days %lld</key>
+	<string>Older than %lld days</string>
+	<key>onboarding_all_granted</key>
+	<string>All access granted</string>
+	<key>onboarding_all_granted_hint</key>
+	<string>Sweep can read everything it needs. Nothing else to do.</string>
+	<key>onboarding_checking_hint</key>
+	<string>Checking what is already available.</string>
+	<key>onboarding_continue</key>
+	<string>Continue</string>
+	<key>onboarding_fda_action</key>
+	<string>Open System Settings</string>
+	<key>onboarding_fda_body</key>
+	<string>Needed for Safari history, Mail attachments, iOS backups and Photos caches. macOS does not show a prompt for this — enable Sweep in System Settings. If the status does not update, restart Sweep.</string>
+	<key>onboarding_fda_granted</key>
+	<string>Granted</string>
+	<key>onboarding_fda_missing</key>
+	<string>Not granted</string>
+	<key>onboarding_fda_title</key>
+	<string>Full Disk Access</string>
+	<key>onboarding_folders_action</key>
+	<string>Allow access</string>
+	<key>onboarding_folders_body</key>
+	<string>Sweep reads Downloads, Documents, Desktop and Movies to find large files and old downloads. macOS will ask for each folder.</string>
+	<key>onboarding_folders_denied</key>
+	<string>Access denied — enable it in System Settings</string>
+	<key>onboarding_folders_granted</key>
+	<string>Access granted</string>
+	<key>onboarding_folders_title</key>
+	<string>Access to folders</string>
+	<key>onboarding_folders_unknown</key>
+	<string>Not checked yet</string>
+	<key>onboarding_open_settings</key>
+	<string>Open Settings</string>
+	<key>onboarding_permissions_hint</key>
+	<string>You can change access later in Settings.</string>
+	<key>onboarding_privacy_note</key>
+	<string>Sweep runs entirely on this Mac. Nothing is uploaded.</string>
+	<key>onboarding_recheck</key>
+	<string>Check again</string>
+	<key>onboarding_skip</key>
+	<string>Not now</string>
+	<key>onboarding_some_missing</key>
+	<string>Some access is missing</string>
+	<key>onboarding_some_missing_hint</key>
+	<string>You can continue, but some sections will show less data.</string>
+	<key>onboarding_start</key>
+	<string>Start</string>
+	<key>onboarding_subtitle</key>
+	<string>A local cleaner with transparent rules. No network, no telemetry.</string>
+	<key>onboarding_title</key>
+	<string>Welcome to Sweep</string>
+	<key>open_rules_folder</key>
+	<string>Open Rules folder</string>
+	<key>overview</key>
+	<string>Overview</string>
+	<key>overview_clean</key>
+	<string>Clean selected…</string>
+	<key>overview_clear</key>
+	<string>Deselect all</string>
+	<key>overview_empty_description</key>
+	<string>Select items in sections or use “Select safe”.</string>
+	<key>overview_no_items_description</key>
+	<string>No items were found in the scanned sections.</string>
+	<key>overview_no_items_title</key>
+	<string>Nothing to clean</string>
+	<key>overview_no_scan_description</key>
+	<string>Run a scan to see what can be cleaned.</string>
+	<key>overview_no_scan_title</key>
+	<string>No scan data yet</string>
+	<key>overview_section_count %lld</key>
+	<string>Sections: %lld</string>
+	<key>overview_sections</key>
+	<string>Sections</string>
+	<key>overview_select_safe</key>
+	<string>Select safe</string>
+	<key>overview_selected</key>
+	<string>Selected</string>
+	<key>overview_selected_of_total %lld %lld</key>
+	<string>Selected %1$lld of %2$lld</string>
+	<key>overview_subtitle</key>
+	<string>Everything selected is cleaned in one batch.</string>
+	<key>overview_title</key>
+	<string>Overview</string>
+	<key>plan_error_browser %@</key>
+	<string>Close %@: history can't be deleted while the browser is running</string>
+	<key>plan_error_confirmation</key>
+	<string>Confirm permanent deletion</string>
+	<key>plan_error_empty</key>
+	<string>Nothing selected</string>
+	<key>plan_error_invalid</key>
+	<string>The selection contains a foreign item</string>
+	<key>plan_error_mixed</key>
+	<string>Internal error: mixed deletion modes</string>
+	<key>plan_error_policy</key>
+	<string>Policy rejected all selected items</string>
+	<key>plan_error_unknown %@</key>
+	<string>Cleanup is unavailable: %@</string>
+	<key>plan_failed_title</key>
+	<string>Cleanup is unavailable</string>
+	<key>privacy_hint</key>
+	<string>Deleted permanently. Close the browser first, otherwise the rule is blocked.</string>
+	<key>queued</key>
+	<string>In queue</string>
+	<key>ready</key>
+	<string>Ready</string>
+	<key>refresh</key>
+	<string>Refresh</string>
+	<key>report_aborted %@</key>
+	<string>Aborted: %@</string>
+	<key>report_apfs_clones</key>
+	<string>APFS clones: the shown size may exceed the space actually freed.</string>
+	<key>report_browser_running</key>
+	<string>Browser is running — nothing was deleted</string>
+	<key>report_empty_description</key>
+	<string>Run a cleanup to see results here.</string>
+	<key>report_empty_title</key>
+	<string>No report yet</string>
+	<key>report_journal_degraded</key>
+	<string>The journal was not fully written</string>
+	<key>report_permanent</key>
+	<string>deleted permanently</string>
+	<key>report_title</key>
+	<string>Report</string>
+	<key>report_trashed</key>
+	<string>moved to Trash</string>
+	<key>rescan</key>
+	<string>Scan again</string>
+	<key>restore</key>
+	<string>Restore</string>
+	<key>retry</key>
+	<string>Try Again</string>
+	<key>risk_caution</key>
+	<string>Caution</string>
+	<key>risk_safe</key>
+	<string>Safe</string>
+	<key>rule_not_scanned_description</key>
+	<string>Run a scan for this section or for all sections.</string>
+	<key>rule_not_scanned_title</key>
+	<string>Section not scanned</string>
+	<key>scan</key>
+	<string>Scan</string>
+	<key>scan_all</key>
+	<string>Scan All</string>
+	<key>scan_between_sections</key>
+	<string>Moving to the next section…</string>
+	<key>scan_cancel_hint</key>
+	<string>Partial results are not shown. You can cancel at any time.</string>
+	<key>scan_category %@</key>
+	<string>Scan category “%@”</string>
+	<key>scan_elapsed</key>
+	<string>Elapsed</string>
+	<key>scan_failed %@</key>
+	<string>Scan interrupted: %@</string>
+	<key>scan_home_folder</key>
+	<string>Scan Home Folder</string>
+	<key>scan_progress %@ %lld</key>
+	<string>%@: %lld items</string>
+	<key>scan_rule %@</key>
+	<string>Scan “%@”</string>
+	<key>scan_scope_all</key>
+	<string>Scan: all sections</string>
+	<key>scan_scope_category %@</key>
+	<string>Scan: category “%@”</string>
+	<key>scan_scope_rule %@</key>
+	<string>Scan: “%@”</string>
+	<key>scan_screen_title</key>
+	<string>Scanning</string>
+	<key>scan_sections_progress %lld %lld</key>
+	<string>%1$lld of %2$lld sections</string>
+	<key>scan_stale_message</key>
+	<string>Items were restored after undo. Run a new scan to refresh the report.</string>
+	<key>scan_stale_title</key>
+	<string>Scan results are stale</string>
+	<key>scan_this_section</key>
+	<string>Scan this section</string>
+	<key>scan_total</key>
+	<string>Total</string>
+	<key>scanning</key>
+	<string>Scanning…</string>
+	<key>select_item %@</key>
+	<string>Select %@</string>
+	<key>selected_count %lld</key>
+	<string>Selected: %lld</string>
+	<key>settings</key>
+	<string>Settings…</string>
+	<key>settings_about</key>
+	<string>About</string>
+	<key>settings_access</key>
+	<string>Access</string>
+	<key>settings_data</key>
+	<string>Data</string>
+	<key>settings_local_note</key>
+	<string>Sweep works locally: no network, telemetry, or automatic updates.</string>
+	<key>settings_onboarding</key>
+	<string>Show welcome again</string>
+	<key>settings_rules_note</key>
+	<string>Rules are plain JSON in the Rules folder. Changes apply after restart.</string>
+	<key>settings_support_path</key>
+	<string>Support folder</string>
+	<key>settings_title</key>
+	<string>Sweep Settings</string>
+	<key>settings_version</key>
+	<string>Version</string>
+	<key>show_in_finder</key>
+	<string>Show in Finder</string>
+	<key>sort_by</key>
+	<string>Sort</string>
+	<key>sort_date_newest</key>
+	<string>Newest first</string>
+	<key>sort_date_oldest</key>
+	<string>Oldest first</string>
+	<key>sort_name_asc</key>
+	<string>Name A–Z</string>
+	<key>sort_name_desc</key>
+	<string>Name Z–A</string>
+	<key>sort_size_asc</key>
+	<string>Size: smallest first</string>
+	<key>sort_size_desc</key>
+	<string>Size: largest first</string>
+	<key>space_confirm_button</key>
+	<string>Move to Trash</string>
+	<key>space_confirm_title</key>
+	<string>Move to Trash?</string>
+	<key>space_confirm_undo</key>
+	<string>Items can be restored from Trash. Sweep keeps an undo record.</string>
+	<key>space_container_cache_warning</key>
+	<string>The app may recreate this cache. Close the app before cleaning.</string>
+	<key>space_denied_hint</key>
+	<string>These paths are protected or outside the allowed area.</string>
+	<key>space_denied_title</key>
+	<string>Not deleted</string>
+	<key>space_done</key>
+	<string>Moved to Trash</string>
+	<key>space_done_summary</key>
+	<string>%lld items · %@</string>
+	<key>space_failed</key>
+	<string>Could not prepare cleanup</string>
+	<key>space_reason_app_data</key>
+	<string>App data</string>
+	<key>space_reason_bundle</key>
+	<string>App bundle</string>
+	<key>space_reason_credentials</key>
+	<string>Credentials</string>
+	<key>space_reason_denylist</key>
+	<string>Protected path</string>
+	<key>space_reason_immutable</key>
+	<string>Immutable</string>
+	<key>space_reason_not_found</key>
+	<string>Not found</string>
+	<key>space_reason_not_worktree</key>
+	<string>Not a worktree</string>
+	<key>space_reason_package</key>
+	<string>Package</string>
+	<key>space_reason_policy</key>
+	<string>Policy</string>
+	<key>space_reason_protected</key>
+	<string>Protected</string>
+	<key>space_reason_runtime</key>
+	<string>Runtime data</string>
+	<key>space_reason_symlink</key>
+	<string>Symlink</string>
+	<key>space_reason_trash</key>
+	<string>Already in Trash</string>
+	<key>space_reason_vcs</key>
+	<string>VCS metadata</string>
+	<key>space_selected_summary</key>
+	<string>%lld items · %@</string>
+	<key>space_worktree_warning</key>
+	<string>Git metadata in the main repository stays; you can run `git worktree prune` manually later. Undo restores the directory.</string>
+	<key>stage_finished</key>
+	<string>Done</string>
+	<key>stage_scanning</key>
+	<string>Scanning</string>
+	<key>status_cancelled</key>
+	<string>Cancelled</string>
+	<key>tcc_banner_action</key>
+	<string>Open Full Disk Access settings</string>
+	<key>tcc_banner_title</key>
+	<string>No access to some folders</string>
+	<key>undo_conflicts</key>
+	<string>Conflicts (not overwritten)</string>
+	<key>undo_missing</key>
+	<string>Missing from Trash</string>
+	<key>undo_permanent</key>
+	<string>Permanent</string>
+	<key>undo_restored</key>
+	<string>Restored</string>
+	<key>undo_title</key>
+	<string>Restore files</string>
+	<key>undo_uncertain</key>
+	<string>Uncertain</string>
+</dict>
+</plist>

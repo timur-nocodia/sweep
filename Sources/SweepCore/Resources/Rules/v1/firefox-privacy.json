@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "firefox-privacy",
+  "title": "Firefox history and cookies",
+  "localizedTitles": { "ru": "История и куки Firefox" },
+  "category": "privacy",
+  "risk": "caution",
+  "kind": "privacy",
+  "roots": [
+    "~/Library/Application Support/Firefox/Profiles/*/places.sqlite",
+    "~/Library/Application Support/Firefox/Profiles/*/places.sqlite-wal",
+    "~/Library/Application Support/Firefox/Profiles/*/places.sqlite-shm",
+    "~/Library/Application Support/Firefox/Profiles/*/cookies.sqlite",
+    "~/Library/Application Support/Firefox/Profiles/*/cookies.sqlite-wal",
+    "~/Library/Application Support/Firefox/Profiles/*/cookies.sqlite-shm"
+  ],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "permanent",
+  "browsers": ["org.mozilla.firefox"]
+}

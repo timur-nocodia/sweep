@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "user-logs",
+  "title": "Logs and reports",
+  "localizedTitles": { "ru": "Логи и отчёты" },
+  "category": "system",
+  "risk": "safe",
+  "kind": "glob",
+  "roots": ["~/Library/Logs/*"],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "trash"
+}

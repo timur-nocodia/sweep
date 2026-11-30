@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "xcode-archives",
+  "title": "Xcode Archives",
+  "localizedTitles": { "ru": "Архивы Xcode" },
+  "category": "developer",
+  "risk": "caution",
+  "kind": "glob",
+  "roots": ["~/Library/Developer/Xcode/Archives/*"],
+  "exclude": [],
+  "minAgeDays": 90,
+  "minSizeBytes": 0,
+  "deletion": "trash"
+}

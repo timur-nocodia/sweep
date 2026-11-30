@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "mail-attachments",
+  "title": "Mail attachments",
+  "localizedTitles": { "ru": "Вложения Mail" },
+  "category": "system",
+  "risk": "caution",
+  "kind": "glob",
+  "roots": [
+    "~/Library/Containers/com.apple.mail/Data/Library/Mail Downloads/*",
+    "~/Library/Mail/**/MailData/Attachments/*"
+  ],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "trash"
+}

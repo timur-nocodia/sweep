@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "xcode-device-support",
+  "title": "iOS device support",
+  "localizedTitles": { "ru": "Поддержка iOS-устройств" },
+  "category": "developer",
+  "risk": "caution",
+  "kind": "glob",
+  "roots": ["~/Library/Developer/Xcode/iOS DeviceSupport/*"],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "trash"
+}

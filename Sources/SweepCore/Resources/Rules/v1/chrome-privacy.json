@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "chrome-privacy",
+  "title": "Chrome history and cookies",
+  "localizedTitles": { "ru": "История и куки Chrome" },
+  "category": "privacy",
+  "risk": "caution",
+  "kind": "privacy",
+  "roots": [
+    "~/Library/Application Support/Google/Chrome/*/History",
+    "~/Library/Application Support/Google/Chrome/*/History-journal",
+    "~/Library/Application Support/Google/Chrome/*/Cookies",
+    "~/Library/Application Support/Google/Chrome/*/Cookies-journal",
+    "~/Library/Application Support/Google/Chrome/*/Network/Cookies",
+    "~/Library/Application Support/Google/Chrome/*/Network/Cookies-journal"
+  ],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "permanent",
+  "browsers": ["com.google.Chrome"]
+}

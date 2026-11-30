@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "user-caches",
+  "title": "Application caches",
+  "localizedTitles": { "ru": "Кэши приложений" },
+  "category": "system",
+  "risk": "safe",
+  "kind": "glob",
+  "roots": ["~/Library/Caches/*"],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "trash"
+}

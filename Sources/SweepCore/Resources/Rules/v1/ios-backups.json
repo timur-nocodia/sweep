@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "ios-backups",
+  "title": "iOS backups",
+  "localizedTitles": { "ru": "iOS-бэкапы" },
+  "category": "system",
+  "risk": "caution",
+  "kind": "glob",
+  "roots": ["~/Library/Application Support/MobileSync/Backup/*"],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "trash"
+}

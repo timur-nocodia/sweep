@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "uninstaller",
+  "title": "Applications",
+  "localizedTitles": { "ru": "Приложения" },
+  "category": "applications",
+  "risk": "caution",
+  "kind": "bundle",
+  "roots": [],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "trash"
+}

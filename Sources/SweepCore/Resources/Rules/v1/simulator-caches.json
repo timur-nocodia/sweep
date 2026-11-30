@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "simulator-caches",
+  "title": "Simulator caches",
+  "localizedTitles": { "ru": "Кэши симулятора" },
+  "category": "developer",
+  "risk": "safe",
+  "kind": "glob",
+  "roots": ["~/Library/Developer/CoreSimulator/Caches/*"],
+  "exclude": [],
+  "minAgeDays": 0,
+  "minSizeBytes": 0,
+  "deletion": "trash"
+}
